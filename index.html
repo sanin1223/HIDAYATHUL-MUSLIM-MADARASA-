@@ -1,0 +1,416 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HIDAYATHUL MUSLIMIN MADARASA</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+
+    /* BACKGROUND IMAGE */
+    background-image:url('mosque.jpg');
+
+    /* FULL SCREEN */
+    background-size:cover;
+
+    /* CENTER IMAGE */
+    background-position:center;
+
+    /* NO REPEAT */
+    background-repeat:no-repeat;
+
+    /* FIXED */
+    background-attachment:fixed;
+
+    color:white;
+}
+
+/* DARK OVERLAY */
+
+.overlay{
+    background:rgba(0,0,0,0.75);
+    min-height:100vh;
+}
+
+/* HEADER */
+
+header{
+    text-align:center;
+    padding:40px 20px;
+    background:rgba(0,100,0,0.7);
+}
+
+header h1{
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:20px;
+}
+
+/* MAIN CONTAINER */
+
+.container{
+    width:95%;
+    margin:auto;
+    padding:40px 0;
+}
+
+/* TITLE */
+
+.title{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:35px;
+    color:#7CFC00;
+}
+
+/* GRID */
+
+.categories{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+/* CARD */
+
+.card{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(5px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:20px;
+    padding:25px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    background:rgba(255,255,255,0.18);
+}
+
+/* CARD TITLE */
+
+.card h2{
+    text-align:center;
+    color:#7CFC00;
+    margin-bottom:18px;
+    font-size:32px;
+}
+
+/* LESSONS */
+
+.lesson{
+    background:rgba(255,255,255,0.15);
+    padding:10px;
+    margin:8px 0;
+    border-radius:8px;
+    font-size:15px;
+}
+
+/* BUTTON */
+
+button{
+    width:100%;
+    padding:13px;
+    margin-top:18px;
+    border:none;
+    border-radius:10px;
+    background:#00aa44;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#007a33;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(0,100,0,0.7);
+    margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+    <h1>HIDAYATHUL MUSLIMIN MADARASA</h1>
+    <p>Islamic Lessons From Class 1 To +2</p>
+</header>
+
+<div class="container">
+
+<h2 class="title">Choose Your Class</h2>
+
+<div class="categories">
+
+<!-- CLASS 1 -->
+
+<div class="card">
+
+<h2>Class 1</h2>
+
+<div class="lesson">📖 Arabic Alphabet</div>
+<div class="lesson">📖 Noorani Qaida</div>
+<div class="lesson">📖 Basic Quran Reading</div>
+<div class="lesson">🕌 Kalima</div>
+<div class="lesson">🕌 Small Dua</div>
+<div class="lesson">📘 Good Manners</div>
+
+<button onclick="openClass('Class 1')">
+Open Class 1
+</button>
+
+</div>
+
+<!-- CLASS 2 -->
+
+<div class="card">
+
+<h2>Class 2</h2>
+
+<div class="lesson">📖 Quran Reading</div>
+<div class="lesson">📖 Tajweed Basics</div>
+<div class="lesson">🕌 Wudu</div>
+<div class="lesson">🕌 Salah Steps</div>
+<div class="lesson">📘 Prophet Stories</div>
+<div class="lesson">📘 Islamic Habits</div>
+
+<button onclick="openClass('Class 2')">
+Open Class 2
+</button>
+
+</div>
+
+<!-- CLASS 3 -->
+
+<div class="card">
+
+<h2>Class 3</h2>
+
+<div class="lesson">📖 Surah Memorization</div>
+<div class="lesson">📖 Quran Writing</div>
+<div class="lesson">🕌 Azan</div>
+<div class="lesson">🕌 Islamic Months</div>
+<div class="lesson">📘 Seerah Stories</div>
+<div class="lesson">📘 Arabic Words</div>
+
+<button onclick="openClass('Class 3')">
+Open Class 3
+</button>
+
+</div>
+
+<!-- CLASS 4 -->
+
+<div class="card">
+
+<h2>Class 4</h2>
+
+<div class="lesson">📖 Quran Tajweed</div>
+<div class="lesson">📖 Memorization</div>
+<div class="lesson">🕌 Fasting Basics</div>
+<div class="lesson">🕌 Zakat Introduction</div>
+<div class="lesson">📘 Islamic History</div>
+<div class="lesson">📘 Moral Education</div>
+
+<button onclick="openClass('Class 4')">
+Open Class 4
+</button>
+
+</div>
+
+<!-- CLASS 5 -->
+
+<div class="card">
+
+<h2>Class 5</h2>
+
+<div class="lesson">📖 Quran Meaning</div>
+<div class="lesson">📖 Tafseer Basics</div>
+<div class="lesson">🕌 Salah Importance</div>
+<div class="lesson">🕌 Islamic Festivals</div>
+<div class="lesson">📘 Islamic Ethics</div>
+<div class="lesson">📘 Hadith Basics</div>
+
+<button onclick="openClass('Class 5')">
+Open Class 5
+</button>
+
+</div>
+
+<!-- CLASS 6 -->
+
+<div class="card">
+
+<h2>Class 6</h2>
+
+<div class="lesson">📖 Advanced Tajweed</div>
+<div class="lesson">📖 Quran Translation</div>
+<div class="lesson">🕌 Fiqh Basics</div>
+<div class="lesson">🕌 Islamic Finance</div>
+<div class="lesson">📘 Prophet Biography</div>
+<div class="lesson">📘 Good Character</div>
+
+<button onclick="openClass('Class 6')">
+Open Class 6
+</button>
+
+</div>
+
+<!-- CLASS 7 -->
+
+<div class="card">
+
+<h2>Class 7</h2>
+
+<div class="lesson">📖 Tafseer Study</div>
+<div class="lesson">📖 Quran Memorization</div>
+<div class="lesson">🕌 Fasting Rules</div>
+<div class="lesson">🕌 Zakat Rules</div>
+<div class="lesson">📘 Hadith Study</div>
+<div class="lesson">📘 Islamic Culture</div>
+
+<button onclick="openClass('Class 7')">
+Open Class 7
+</button>
+
+</div>
+
+<!-- CLASS 8 -->
+
+<div class="card">
+
+<h2>Class 8</h2>
+
+<div class="lesson">📖 Quran Deep Study</div>
+<div class="lesson">📖 Tajweed Rules</div>
+<div class="lesson">🕌 Aqeedah</div>
+<div class="lesson">🕌 Islamic Law</div>
+<div class="lesson">📘 Muslim Scientists</div>
+<div class="lesson">📘 Arabic Communication</div>
+
+<button onclick="openClass('Class 8')">
+Open Class 8
+</button>
+
+</div>
+
+<!-- CLASS 9 -->
+
+<div class="card">
+
+<h2>Class 9</h2>
+
+<div class="lesson">📖 Advanced Tafseer</div>
+<div class="lesson">📖 Hadith Memorization</div>
+<div class="lesson">🕌 Islamic Economics</div>
+<div class="lesson">🕌 Family Life In Islam</div>
+<div class="lesson">📘 Arabic Literature</div>
+<div class="lesson">📘 Islamic Philosophy</div>
+
+<button onclick="openClass('Class 9')">
+Open Class 9
+</button>
+
+</div>
+
+<!-- CLASS 10 -->
+
+<div class="card">
+
+<h2>Class 10</h2>
+
+<div class="lesson">📖 Quran Interpretation</div>
+<div class="lesson">📖 Hadith Explanation</div>
+<div class="lesson">🕌 Fiqh Advanced</div>
+<div class="lesson">🕌 Islamic Banking</div>
+<div class="lesson">📘 Leadership Training</div>
+<div class="lesson">📘 Moral Studies</div>
+
+<button onclick="openClass('Class 10')">
+Open Class 10
+</button>
+
+</div>
+
+<!-- PLUS ONE -->
+
+<div class="card">
+
+<h2>+1</h2>
+
+<div class="lesson">📖 Advanced Quran Study</div>
+<div class="lesson">📖 Arabic Grammar</div>
+<div class="lesson">🕌 Islamic Jurisprudence</div>
+<div class="lesson">🕌 Aqeedah Study</div>
+<div class="lesson">📘 Comparative Religion</div>
+<div class="lesson">📘 Public Speaking</div>
+
+<button onclick="openClass('+1')">
+Open +1
+</button>
+
+</div>
+
+<!-- PLUS TWO -->
+
+<div class="card">
+
+<h2>+2</h2>
+
+<div class="lesson">📖 Quran Research</div>
+<div class="lesson">📖 Tafseer Advanced</div>
+<div class="lesson">🕌 Fiqh Research</div>
+<div class="lesson">🕌 Islamic Philosophy</div>
+<div class="lesson">📘 Modern Islamic Studies</div>
+<div class="lesson">📘 Community Service</div>
+
+<button onclick="openClass('+2')">
+Open +2
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 HIDAYATHUL MUSLIMIN MADARASA-DESIGN BY SANIN
+</footer>
+
+</div>
+
+<script>
+
+function openClass(className){
+    alert("Welcome to " + className);
+}
+
+</script>
+
+</body>
+</html>
+ 
